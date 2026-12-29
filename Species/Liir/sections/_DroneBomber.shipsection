@@ -6,7 +6,7 @@ shipsection
 
 	requires				DRN_Assault
 
-	health					480
+	health					840
 	mass					450
 
 	preview_ofs				"0 40 -2"

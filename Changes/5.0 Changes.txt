@@ -30,13 +30,14 @@
 		Fixed the Dual Medium Autocannon, whose ship and planet ranges were swapped.
 
 	Drone health:
-		Combat Drones and Advanced Combat Drones are tougher. Bomber and minelayer drones are unchanged.
+		Combat Drones and Advanced Combat Drones are tougher.
 			Hiver: 800 (was 640), Advanced 1,600 (unchanged)
 			Human: 640 (was 480), Advanced 1,280 (was 720)
 			Liir: 560 (was 320), Advanced 1,120 (was 640)
 			Morrigi: 600 (was 416), Advanced 1,200 (was 832)
 			Tarkas: 660 (was 480), Advanced 1,320 (was 960)
 			Zuul: 520 (was 272), Advanced 1,040 (was 544)
+		Liir Bomber and Minelayer drones now have 840 health (was 480), and the Zuul ones 780 (was 376). The other races' are unchanged.
 
 	System Killer:
 		Appears from turn 200 (was 150), only on maps with at least 100 systems (was 50), and has 100,000 health (was 140,000).

@@ -120,7 +120,7 @@ Prices:
 
 #### Drone health
 - Combat Drones and Advanced Combat Drones are tougher. The Hiver Advanced drone already had 1,600 and is unchanged.
-- Bomber and minelayer drones are unchanged.
+- Liir Bomber and Minelayer drones now have 840 health (was 480), and the Zuul ones 780 (was 376), so they are no longer weaker than the normal drone. The other races' are unchanged.
 
 | Race    | Combat: old | Combat: new | Advanced: old | Advanced: new |
 | ------- | ----------- | ----------- | ------------- | ------------- |
