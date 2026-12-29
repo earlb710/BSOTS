@@ -7,7 +7,7 @@ shipsection
 	design_class			rider
 	entity_class			"DroneRider"
 
-	health					272
+	health					520
 	mass					300
 	command_cost			0
 	maintenance_cost		0

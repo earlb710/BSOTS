@@ -6,7 +6,7 @@ shipsection
 
 	requires				DRN_AdvFrm
 
-	health					544
+	health					1040
 	mass					600
 
 	preview_ofs				"-1 30 0"

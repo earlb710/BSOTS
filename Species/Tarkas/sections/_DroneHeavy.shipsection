@@ -5,7 +5,7 @@ shipsection
 	entity_class			"DroneRider"
 	requires				DRN_AdvFrm
 
-	health					960
+	health					1320
 	mass					640
 
 	preview_ofs				"-2 30 0"

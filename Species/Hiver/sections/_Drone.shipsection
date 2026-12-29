@@ -7,7 +7,7 @@ shipsection
 	dam_model				Species/Hiver/art/sections/Drone.X
 	entity_class			"DroneRider"
 
-	health					640
+	health					800
 	mass					400
 	command_cost			0
 	maintenance_cost		0

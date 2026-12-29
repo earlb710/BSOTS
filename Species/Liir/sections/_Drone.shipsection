@@ -7,7 +7,7 @@ shipsection
 	dam_model				Species/Liir/art/sections/LiirLightDrone.X
 	entity_class			"DroneRider"
 
-	health					320
+	health					560
 	mass					300
 	autonomous				true	// actually means this is a ship with only a mission section
 	command_cost			0

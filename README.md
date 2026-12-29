@@ -10,6 +10,7 @@ Current version: 5.0
       - [Suspended Animation colony ships](#suspended-animation-colony-ships)
       - [Maintenance and ship costs](#maintenance-and-ship-costs)
       - [Weapon balance](#weapon-balance)
+      - [Drone health](#drone-health)
       - [System Killer](#system-killer)
       - [Computer players](#computer-players)
       - [Other fixes](#other-fixes)
@@ -116,6 +117,19 @@ Prices:
 | Polarized plasma cannons, dual and triple              | 5,400  | 1,800  |
 | Polarized fusion cannons, dual and triple              | 27,000 | 9,000  |
 | Polarized antimatter cannons, dual and triple          | 45,000 | 15,000 |
+
+#### Drone health
+- Combat Drones and Advanced Combat Drones are tougher. The Hiver Advanced drone already had 1,600 and is unchanged.
+- Bomber and minelayer drones are unchanged.
+
+| Race    | Combat: old | Combat: new | Advanced: old | Advanced: new |
+| ------- | ----------- | ----------- | ------------- | ------------- |
+| Hiver   | 640         | 800         | 1,600         | 1,600         |
+| Human   | 480         | 640         | 720           | 1,280         |
+| Liir    | 320         | 560         | 640           | 1,120         |
+| Morrigi | 416         | 600         | 832           | 1,200         |
+| Tarkas  | 480         | 660         | 960           | 1,320         |
+| Zuul    | 272         | 520         | 544           | 1,040         |
 
 #### System Killer
 - Appears from turn 200 (was 150), only on maps with at least 100 systems (was 50), and has 100,000 health (was 140,000).
