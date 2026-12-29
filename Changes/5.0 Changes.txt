@@ -37,10 +37,11 @@
 			Morrigi: 600 (was 416), Advanced 1,200 (was 832)
 			Tarkas: 660 (was 480), Advanced 1,320 (was 960)
 			Zuul: 520 (was 272), Advanced 1,040 (was 544)
-		Liir Bomber and Minelayer drones now have 840 health (was 480), and the Zuul ones 780 (was 376). The other races' are unchanged.
+		Bomber and Minelayer drones: Hiver 1,200 (was 960), Liir 840 (was 480), Morrigi 900 (was 624), Tarkas 990 (was 720), Zuul 780 (was 376). Humans stay at 960.
 
-	System Killer:
-		Appears from turn 200 (was 150), only on maps with at least 100 systems (was 50), and has 100,000 health (was 140,000).
+	System Killer, Puppet Master and Locusts:
+		The Puppet Master and the Locusts appear from turn 200 (was 150).
+		The System Killer appears from turn 200 (was 150), only on maps with at least 100 systems (was 50), and has 100,000 health (was 140,000).
 
 	Computer players:
 		Corrected the damage estimates the AI uses to choose weapons, so it should make better choices. These do not change what the weapons do.

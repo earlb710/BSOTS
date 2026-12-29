@@ -16,11 +16,11 @@ SYSTEMKILLER_MINTURN	200		// First turn to start rolling for system killer to sh
 SYSTEMKILLER_MINSYS		100		// Minimum number of systems in a map for system killer to show up.
 
 PUPPETMASTER_ODDS		1.0
-PUPPETMASTER_MINTURN	150
+PUPPETMASTER_MINTURN	200
 PUPPETMASTER_MINSYS		50
 
 LOCUST_ODDS				1.0
-LOCUST_MINTURN			150
+LOCUST_MINTURN			200
 LOCUST_MINSYS			50
 
 // PLANETRU = planet ru

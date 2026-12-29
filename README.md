@@ -11,7 +11,7 @@ Current version: 5.0
       - [Maintenance and ship costs](#maintenance-and-ship-costs)
       - [Weapon balance](#weapon-balance)
       - [Drone health](#drone-health)
-      - [System Killer](#system-killer)
+      - [System Killer, Puppet Master and Locusts](#system-killer-puppet-master-and-locusts)
       - [Computer players](#computer-players)
       - [Other fixes](#other-fixes)
     - [4.0.6](#406)
@@ -120,7 +120,7 @@ Prices:
 
 #### Drone health
 - Combat Drones and Advanced Combat Drones are tougher. The Hiver Advanced drone already had 1,600 and is unchanged.
-- Liir Bomber and Minelayer drones now have 840 health (was 480), and the Zuul ones 780 (was 376), so they are no longer weaker than the normal drone. The other races' are unchanged.
+- Bomber and Minelayer drones are tougher for every race except the Humans, who stay at 960.
 
 | Race    | Combat: old | Combat: new | Advanced: old | Advanced: new |
 | ------- | ----------- | ----------- | ------------- | ------------- |
@@ -131,8 +131,18 @@ Prices:
 | Tarkas  | 480         | 660         | 960           | 1,320         |
 | Zuul    | 272         | 520         | 544           | 1,040         |
 
-#### System Killer
-- Appears from turn 200 (was 150), only on maps with at least 100 systems (was 50), and has 100,000 health (was 140,000).
+| Race    | Bomber and Minelayer: old | Bomber and Minelayer: new |
+| ------- | ------------------------- | ------------------------- |
+| Hiver   | 960                       | 1,200                     |
+| Human   | 960                       | 960                       |
+| Liir    | 480                       | 840                       |
+| Morrigi | 624                       | 900                       |
+| Tarkas  | 720                       | 990                       |
+| Zuul    | 376                       | 780                       |
+
+#### System Killer, Puppet Master and Locusts
+- The Puppet Master and the Locusts appear from turn 200 (was 150).
+- The System Killer appears from turn 200 (was 150), only on maps with at least 100 systems (was 50), and has 100,000 health (was 140,000).
 
 #### Computer players
 - Corrected the damage estimates the AI uses to choose weapons, so it should make better choices. These do not change what the weapons do:

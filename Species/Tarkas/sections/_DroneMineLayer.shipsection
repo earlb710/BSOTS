@@ -6,7 +6,7 @@ shipsection
 
 	requires				DRN_Mine
 
-	health					720
+	health					990
 	mass					480
 
 	preview_ofs				"-2 30 0"
