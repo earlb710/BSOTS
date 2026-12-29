@@ -61,10 +61,10 @@ Start a new game for this version. The tech tree has changed, so older saves may
 
 #### Trade and freighters
 - Trade is back for Humans, Hivers, Liir and Tarkas as well as the Morrigi. FTL Economics unlocks freighters, trade routes and trade stations. The Zuul still cannot trade.
-- Each trade route takes up to 5 freighters (was 1), and income is paid per freighter: 5,000 for a small freighter (was 10,000) and 15,000 for a Mega (was 10,000).
+- Each trade route takes up to 5 freighters (was 1), and income is paid per freighter: 5,000 for a small freighter and 15,000 for a Mega or Q-Mega (all were 10,000).
 - Only the Morrigi can build the big freighters, Mega and Q-Mega (formerly Q-Ship).
 - New ship: the Q-Small, a small freighter with four more light turrets and one more medium gun. It is unlocked by its own new tech, Q-Small Construction.
-- Known issue: the Q-Mega is set to earn 15,000, but it is classed as a destroyer, so it probably earns 5,000.
+- The Q-Mega is a cruiser again, as in the original game. The mod had it classed as a destroyer.
 
 #### Suspended Animation colony ships
 - New ship section: "Colonizer, Suspended Animation", for every race except the Zuul. It needs the Suspended Animation tech.

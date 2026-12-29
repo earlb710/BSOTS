@@ -3,7 +3,7 @@ shipsection
 	model					Species/Liir/art/sections/CrfreighterQ.X
 	preview_ofs				"-30 -270 0"
 	section_type			mission
-	section_class			destroyer
+	section_class			cruiser
 
 	health					8960
 	mass					14000

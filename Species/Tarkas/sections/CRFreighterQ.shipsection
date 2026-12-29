@@ -3,7 +3,7 @@ shipsection
 	model					Species/Tarkas/art/sections/CrfreighterQ.X
 	preview_ofs				"-30 -570 0"
 	section_type			mission
-	section_class			destroyer
+	section_class			cruiser
 
 	health					12800
 	mass					16500

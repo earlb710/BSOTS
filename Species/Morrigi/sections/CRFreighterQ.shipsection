@@ -3,7 +3,7 @@ shipsection
 	model					Species/Morrigi/art/sections/CrfreighterQ.X
 	preview_ofs				"-70 -250 0"
 	section_type			mission
-	section_class			destroyer
+	section_class			cruiser
 
 	health					14000
 	mass					16000
