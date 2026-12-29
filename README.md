@@ -6,6 +6,13 @@ Current version: 5.0
   - [Credits](#credits)
   - [Recent Fixes](#recent-fixes)
     - [5.0](#50)
+      - [Trade and freighters](#trade-and-freighters)
+      - [Suspended Animation colony ships](#suspended-animation-colony-ships)
+      - [Maintenance and ship costs](#maintenance-and-ship-costs)
+      - [Weapon balance](#weapon-balance)
+      - [System Killer](#system-killer)
+      - [Computer players](#computer-players)
+      - [Other fixes](#other-fixes)
     - [4.0.6](#406)
     - [4.0.5](#405)
   - [Major Rules Changes](#major-rules-changes)
@@ -52,18 +59,28 @@ Much appreciation to all of the authors of various mods, contributors to BSOTS, 
 ### 5.0
 Start a new game for this version. The tech tree has changed, so older saves may not work properly.
 
-**Trade and freighters**
+#### Trade and freighters
 - Trade is back for Humans, Hivers, Liir and Tarkas as well as the Morrigi. FTL Economics unlocks freighters, trade routes and trade stations. The Zuul still cannot trade.
 - Each trade route takes up to 5 freighters (was 1), and income is paid per freighter: 5,000 for a small freighter (was 10,000) and 15,000 for a Mega (was 10,000).
 - Only the Morrigi can build the big freighters, Mega and Q-Mega (formerly Q-Ship).
 - New ship: the Q-Small, a small freighter with four more light turrets and one more medium gun. It is unlocked by its own new tech, Q-Small Construction.
 - Known issue: the Q-Mega is set to earn 15,000, but it is classed as a destroyer, so it probably earns 5,000.
 
-**Colonization**
-- The Colonizer section now costs 900 maintenance (was 300). The Zuul still pay 300.
-- New ship section: "Colonizer, Suspended Animation", for every race except the Zuul. It needs the Suspended Animation tech, carries five times the colonists, costs 300 maintenance, and its build price is 40% higher. It replaces the Suspended Animation option on the normal Colonizer.
+#### Suspended Animation colony ships
+- New ship section: "Colonizer, Suspended Animation", for every race except the Zuul. It needs the Suspended Animation tech.
+- It carries five times the colonists and costs 300 maintenance. Its build price is 40% higher.
+- It replaces the Suspended Animation option on the normal Colonizer.
+- The normal Colonizer now costs 900 maintenance (was 300). The Zuul still pay 300.
 
-**Maintenance and ship costs**
+| Race    | Colonists: normal | Colonists: Suspended Animation | Build price: normal | Build price: Suspended Animation |
+| ------- | ----------------- | ------------------- | ------------------- | ------------------- |
+| Hiver   | 200               | 1,000               | 18,000              | 25,200              |
+| Human   | 100               | 500                 | 20,000              | 28,000              |
+| Liir    | 70                | 350                 | 25,000              | 35,000              |
+| Morrigi | 150               | 750                 | 24,200              | 33,880              |
+| Tarkas  | 60                | 300                 | 22,000              | 30,800              |
+
+#### Maintenance and ship costs
 - Section descriptions now show their maintenance cost.
 - All stations cost 5,000 maintenance. Most were 10,000, and a few ranged from 0 to 100,000.
 - Small freighters and Local Patrol ships cost 200 (was 300), and the Mega freighter costs 2,000 (was 3,000).
@@ -71,24 +88,46 @@ Start a new game for this version. The tech tree has changed, so older saves may
 - AI bridges cost 2.5 times the standard bridge to build. That is much cheaper than before on destroyers and cruisers, and more expensive on dreadnoughts for most races.
 - Fixed the maintenance of the Hiver Constructor II (now 2,500) and the Human "Battle, War" cruiser section (now 3,000).
 
-**Weapons**
-- Point Defense Phaser: range 1,000 (was 575) and 25% more damage.
-- Point Defense Pulsed Phaser: range 1,200 (was 1,000) and 15% more damage.
-- Triple Plasma, Fusion and Antimatter Cannons, including the polarized versions, do 20% more damage to ships.
-- Huge Stormers and Huge AP Stormers cost 10,000 (was 5,000).
-- Corrected prices: Dual Fast Multi-Warhead Missile 24,000 (was 8,000), Spinal Heavy Antimatter Cannon 25,000 (was 7,000), and Dual Heavy Phasers and Dual Heavy Pulsed Phasers 15,000 (was 45,000).
-- Corrected prices: polarized dual and triple cannons and the Triple Plasma Cannon cost a third of what they did.
-- Fixed the Dual Medium Autocannon, whose ship and planet ranges were swapped.
+#### Weapon balance
+Damage and range:
 
-**System Killer**
+| Weapon                                                 | Change           | Old   | New   |
+| ------------------------------------------------------ | ---------------- | ----- | ----- |
+| Point Defense Phaser                                   | Range            | 575   | 1,000 |
+| Point Defense Phaser                                   | Damage           | 150   | 188   |
+| Point Defense Pulsed Phaser                            | Range            | 1,000 | 1,200 |
+| Point Defense Pulsed Phaser                            | Damage per shot  | 20    | 23    |
+| Triple Plasma Cannon / polarized                       | Damage per hit   | 180 / 144 | 216 / 173 |
+| Triple Fusion Cannon / polarized                       | Damage per hit   | 250 / 200 | 300 / 240 |
+| Triple Antimatter Cannon / polarized                   | Damage per hit   | 350 / 280 | 420 / 336 |
+| Dual Medium Autocannon (ranges were swapped)           | Range: ships / planets | 1,200 / 750 | 750 / 1,200 |
+
+The triple cannon damage is at effective range, and applies to ships only. Damage to planets is unchanged.
+
+Prices:
+
+| Weapon                                                 | Old    | New    |
+| ------------------------------------------------------ | ------ | ------ |
+| Huge Stormers and Huge AP Stormers                     | 5,000  | 10,000 |
+| Dual Fast Multi-Warhead Missile                        | 8,000  | 24,000 |
+| Spinal Heavy Antimatter Cannon                         | 7,000  | 25,000 |
+| Dual Heavy Phasers and Dual Heavy Pulsed Phasers       | 45,000 | 15,000 |
+| Triple Plasma Cannon                                   | 5,400  | 1,800  |
+| Polarized plasma cannons, dual and triple              | 5,400  | 1,800  |
+| Polarized fusion cannons, dual and triple              | 27,000 | 9,000  |
+| Polarized antimatter cannons, dual and triple          | 45,000 | 15,000 |
+
+#### System Killer
 - Appears from turn 200 (was 150), only on maps with at least 100 systems (was 50), and has 100,000 health (was 140,000).
 
-**Computer players**
-- Corrected the damage estimates the AI uses to choose weapons, so it should make better choices.
+#### Computer players
+- Corrected the damage estimates the AI uses to choose weapons, so it should make better choices. These do not change what the weapons do:
+  - Raised: Huge Stormers, Huge AP Stormers and Dual Small Missiles.
+  - Lowered: triple plasma, fusion and antimatter cannons, the basic emitters, Dumbfire Racks and the Kinetic Kill Missile.
 - The AI can now research the Advanced Emitter and more of the dual beam weapons.
 - Morrigi bio-war ships are on the AI list for attacking planets.
 
-**Other fixes**
+#### Other fixes
 - Morrigi heavy and bomber drones, and the minelayer drones of every race, now use weapon positions that exist on their models.
 - Fixed the turning limits of four guns each on the Morrigi Escort and Electronic Warfare cruisers.
 - The Implosion Mine, Corrosive Missile and small missile techs now point to the right entries.
@@ -118,6 +157,7 @@ Start a new game for this version. The tech tree has changed, so older saves may
 - There is a full tech-tree map included with this mod in the root folder so you can see what techs are where, and what prerequisites they each require, and which techs are core, and which are random.
 
 ### Weapon changes
+- Version 5.0 rebalanced several guns and prices. See [Weapon balance](#weapon-balance) for the old and new values.
 - There are a wider variety of weapons: Missiles, lasers, phasers, energy cannons, disruptor bolts, emitters, etc.
 - Weapons generally have longer ranges than in vanilla SOTS.  So battles begin further out and can take on a more epic feeling to them (hundreds of missiles swarming accross the empty expanse towards your fleet even before you've noticed your opponents ships).
 - Most weapons have comparable firepower to vanilla.  However, there are exceptions.

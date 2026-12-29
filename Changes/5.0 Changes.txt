@@ -8,7 +8,7 @@
 		New ship: the Q-Small, a small freighter with four more light turrets and one more medium gun. It is unlocked by its own new tech, Q-Small Construction.
 		Known issue: the Q-Mega is set to earn 15,000, but it is classed as a destroyer, so it probably earns 5,000.
 
-	Colonization:
+	Suspended Animation colony ships:
 		The Colonizer section now costs 900 maintenance (was 300). The Zuul still pay 300.
 		New ship section: "Colonizer, Suspended Animation", for every race except the Zuul. It needs the Suspended Animation tech, carries five times the colonists, costs 300 maintenance, and its build price is 40% higher. It replaces the Suspended Animation option on the normal Colonizer.
 
@@ -20,7 +20,7 @@
 		AI bridges cost 2.5 times the standard bridge to build. That is much cheaper than before on destroyers and cruisers, and more expensive on dreadnoughts for most races.
 		Fixed the maintenance of the Hiver Constructor II (now 2,500) and the Human "Battle, War" cruiser section (now 3,000).
 
-	Weapons:
+	Weapon balance:
 		Point Defense Phaser: range 1,000 (was 575) and 25% more damage.
 		Point Defense Pulsed Phaser: range 1,200 (was 1,000) and 15% more damage.
 		Triple Plasma, Fusion and Antimatter Cannons, including the polarized versions, do 20% more damage to ships.
@@ -33,7 +33,9 @@
 		Appears from turn 200 (was 150), only on maps with at least 100 systems (was 50), and has 100,000 health (was 140,000).
 
 	Computer players:
-		Corrected the damage estimates the AI uses to choose weapons, so it should make better choices.
+		Corrected the damage estimates the AI uses to choose weapons, so it should make better choices. These do not change what the weapons do.
+			Raised: Huge Stormers, Huge AP Stormers and Dual Small Missiles.
+			Lowered: triple plasma, fusion and antimatter cannons, the basic emitters, Dumbfire Racks and the Kinetic Kill Missile.
 		The AI can now research the Advanced Emitter and more of the dual beam weapons.
 		Morrigi bio-war ships are on the AI list for attacking planets.
 
