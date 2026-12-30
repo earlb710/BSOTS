@@ -35,6 +35,7 @@ Current version: 5.0
     - [Trade](#trade)
     - [Racial Affinity](#racial-affinity)
   - [Configuration Options](#configuration-options)
+  - [Letting the game use more memory](#letting-the-game-use-more-memory)
   - [External Links](#external-links)
 
 ## Credits
@@ -59,6 +60,8 @@ Much appreciation to all of the authors of various mods, contributors to BSOTS, 
 
 ### 5.0
 Start a new game for this version. The tech tree has changed, so older saves may not work properly.
+
+New: `Make 4GB Version.cmd` lets the game use up to 4 GB of memory. See [Letting the game use more memory](#letting-the-game-use-more-memory).
 
 #### Trade and freighters
 - Trade is back for Humans, Hivers, Liir and Tarkas as well as the Morrigi. FTL Economics unlocks freighters, trade routes and trade stations. The Zuul still cannot trade.
@@ -307,6 +310,14 @@ Make sure you stick with the same one for the duration of a game.
 If you really want to switch around, make sure you have the correct file installed as "MasterTechList.tech" when you load and play any specific game (same one you used to create the game with).
 If you switch them up, your game will become very odd, and you may crash the game.
 
+## Letting the game use more memory
+The game can only use 2 GB of memory, and this mod's large planet textures use more of it than the original game's. On 64-bit Windows you can raise the limit to 4 GB:
+
+1. Copy `Make 4GB Version.cmd` into your Sword of the Stars folder, next to `Sword of the Stars.exe`.
+2. Double-click it. It makes a new program called `Sword of the Stars 4GB.exe`.
+3. Start that program to play. Steam's Play button still starts the original.
+
+The script copies your own game program and changes one setting in the copy. Your original is not changed. To undo it, delete the copy.
 ## External Links
 You can still mod the special effects using Kerberos' Apollo editor:
 [Apollo Fx Editor](url=https://www.mediafire.com/file/uotqxbabczk5dpz/Apollo.7z/file)

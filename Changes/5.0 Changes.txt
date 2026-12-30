@@ -50,6 +50,9 @@
 		The AI can now research the Advanced Emitter and more of the dual beam weapons.
 		Morrigi bio-war ships are on the AI list for attacking planets.
 
+	More memory:
+		New script, "Make 4GB Version.cmd". Put it in your game folder and double-click it to make a copy of the game that can use up to 4 GB of memory instead of 2 GB. The original is not changed.
+
 	Other fixes:
 		Morrigi heavy and bomber drones, and the minelayer drones of every race, now use weapon positions that exist on their models.
 		Fixed the turning limits of four guns each on the Morrigi Escort and Electronic Warfare cruisers.
