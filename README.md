@@ -12,6 +12,7 @@ Current version: 5.0
       - [Weapon balance](#weapon-balance)
       - [Drone health](#drone-health)
       - [Strafe Cloaking bridge](#strafe-cloaking-bridge)
+      - [Combined deflector sections](#combined-deflector-sections)
       - [Liir cloaking ships](#liir-cloaking-ships)
       - [System Killer, Puppet Master and Locusts](#system-killer-puppet-master-and-locusts)
       - [Computer players](#computer-players)
@@ -159,6 +160,26 @@ Prices:
 | Morrigi | 20,000 | 33,000   | 53,000           |
 | Tarkas  | 13,000 | 50,000   | 63,000           |
 | Zuul    | 14,000 | 38,000   | 52,000           |
+
+#### Combined deflector sections
+Two new techs, each with its own icon, add sections for every race that combine a deflector with other systems. Each has the same guns as that race's existing Deflector section, and is slower in the same way.
+
+- **Deflector Deep Scan** costs 28,000 research and needs Deflector Field and Quantum Interferometers. It allows:
+  - A destroyer mission section, "Battle, Deflector, Deep Scan", with 500 maintenance.
+  - A cruiser bridge, "Deflector, Deep Scan", with 5,500 maintenance.
+- **Deflector Electronic Warfare** costs 75,000 research and needs Deflector Field and Advanced Electronic Warfare. It allows:
+  - A dreadnought bridge, "Deflector, Electronic Warfare", with 27,500 maintenance.
+
+The build price is the two existing sections added together:
+
+| Race    | Destroyer | Cruiser | Dreadnought |
+| ------- | --------- | ------- | ----------- |
+| Hiver   | 22,000    | 57,000  | 550,000     |
+| Human   | 23,000    | 49,000  | 390,000     |
+| Liir    | 20,000    | 45,000  | 420,000     |
+| Morrigi | 20,900    | 49,500  | 495,000     |
+| Tarkas  | 20,333    | 40,333  | 485,000     |
+| Zuul    | 17,000    | 44,000  | 530,000     |
 
 #### Liir cloaking ships
 - The destroyer Cloaking section now has one medium and one small gun (was one medium).

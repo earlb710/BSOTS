@@ -152,3 +152,6 @@
 151	_Spy.shipsection
 152	_ZuulAssaultShuttle.shipsection
 153	CRStrafeCloaking.shipsection
+154	DEDeflectorScan.shipsection
+155	CRDeflectorScan.shipsection
+156	DNDeflectorEW.shipsection

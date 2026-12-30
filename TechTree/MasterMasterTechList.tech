@@ -1282,6 +1282,8 @@ tech
 	requires	GRP_DECRDN
 
 	allows		"SLD_MkOne		RP:28000	Human:70 	Zuul:25 	Hiver:60 	Tarkas:60 	Liir:90 	Morrigi:90"
+	allows		"SLD_DefScan	RP:28000"
+	allows		"SLD_DefEWAR	RP:75000"
 
 	ship
 	{
@@ -7192,5 +7194,44 @@ tech
 	strategy
 	{
 		inc TECHBEN_FIREPOWER
+	}
+}
+
+tech
+{
+	name		"SLD_DefScan"	// Deflector Deep Scan
+	threat		2
+
+	requires	"SLD_Def"
+	requires	"CCC_AdvSens"
+
+	ship
+	{
+		section DEDeflectorScan
+		section CRDeflectorScan
+	}
+	strategy
+	{
+		inc TECHBEN_DEFENCEBAL
+		inc TECHBEN_DETECTCLOAK
+	}
+}
+
+tech
+{
+	name		"SLD_DefEWAR"	// Deflector Electronic Warfare
+	threat		2
+
+	requires	"SLD_Def"
+	requires	"IND_AdvEWAR"
+
+	ship
+	{
+		section DNDeflectorEW
+	}
+	strategy
+	{
+		inc TECHBEN_DEFENCEBAL
+		inc TECHBEN_EWAR
 	}
 }

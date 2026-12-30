@@ -44,6 +44,11 @@
 		New tech: Strafe Cloaking. It costs 20,000 research and needs both Cloaking Device and Strafe Engineering.
 		The bridge costs 6,000 maintenance, and its build price is the Strafe and Cloaking bridges added together.
 
+	Combined deflector sections:
+		New tech: Deflector Deep Scan. It costs 28,000 research and needs Deflector Field and Quantum Interferometers. It allows a destroyer mission section (500 maintenance) and a cruiser bridge (5,500 maintenance) for every race.
+		New tech: Deflector Electronic Warfare. It costs 75,000 research and needs Deflector Field and Advanced Electronic Warfare. It allows a dreadnought bridge (27,500 maintenance) for every race.
+		Each has the guns and speed of that race's existing Deflector section, and its build price is the two existing sections added together.
+
 	Liir cloaking ships:
 		The destroyer Cloaking section now has one medium and one small gun (was one medium).
 		The cruiser Cloaking section now has one medium and four small guns (was four small).

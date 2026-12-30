@@ -1,0 +1,126 @@
+shipsection
+{
+	model					Species/Hiver/art/sections/DreadnoughtDeflector.X
+	requires				SLD_Def			// this is what gives the ship its deflector
+	requires				SLD_DefEWAR
+	requires				IND_AdvEWAR
+	requires				CCC_SnsJam
+	requires				CCC_AdvSens
+	requires				CCC_QntChaf
+
+	scanrange				8
+	tacticalsensorrange		7000
+	EWAR					true
+	socket_aft				CommandNode
+	section_type			command
+	section_class			Dreadnought
+
+	health					11200
+	mass					20000
+	cost					550000
+	maintenance_cost		27500
+	cpoints					20000
+	crew					90
+
+	option	IND_StlthArm
+	option
+	{
+		option	IND_PlyAlloy
+		option	IND_MagLat
+	}
+	option
+	{
+		option	IND_RefCoat
+		option	IND_ImpRfCt
+	}
+	option
+	{
+		option	IND_QrkRes
+		option	IND_AdmAly
+	}
+	option
+	{
+		option	IND_PredGun
+//		option	CCC_AIFrCon
+	}
+
+	netforcelimits
+	{
+		force_forward		0
+		force_right			0
+		force_up			0
+
+		torque_yaw			2500000000
+		torque_pitch		2500000000
+		torque_roll			2500000000
+
+		speed				-5
+		rotspeed			7
+	}
+
+	bank
+	{
+		turretclass standard
+		turretsize medium
+
+		mount
+		{
+			node MediumGunNode01
+			min_azimuth -20
+			max_azimuth 90
+			min_inclination -15
+			max_inclination 90
+		}
+
+		mount
+		{
+			node MediumGunNode02
+			min_azimuth -20
+			max_azimuth 90
+			min_inclination -15
+			max_inclination 90
+		}
+
+	}
+
+	bank
+	{
+		turretclass standard
+		turretsize medium
+
+		mount
+		{
+			node MediumGunNode03
+			min_azimuth -90
+			max_azimuth 20
+			min_inclination -15
+			max_inclination 90
+		}
+
+		mount
+		{
+			node MediumGunNode04
+			min_azimuth -90
+			max_azimuth 20
+			min_inclination -15
+			max_inclination 90
+		}
+
+	}
+
+	bank
+	{
+		turretclass standard
+		turretsize large
+
+		mount
+		{
+			node HeavyGunNode01
+			min_azimuth -110
+			max_azimuth 110
+			min_inclination -20
+			max_inclination 90
+		}
+
+	}
+}

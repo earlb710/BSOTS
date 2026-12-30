@@ -164,3 +164,6 @@
 163	DEColonySuspended.shipsection
 164	DEFreighterQ.shipsection
 165	CRStrafeCloaking.shipsection
+166	DEDeflectorScan.shipsection
+167	CRDeflectorScan.shipsection
+168	DNDeflectorEW.shipsection

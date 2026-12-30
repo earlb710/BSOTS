@@ -380,6 +380,11 @@
   Human                              DEDeflector     2       45   33   32   32
   Human                              DEDeflector     3       98   32   32   32
 
+  Human                          DEDeflectorScan     0       69   17   22   22
+  Human                          DEDeflectorScan     1       69   51   22   22
+  Human                          DEDeflectorScan     2       45   33   32   32
+  Human                          DEDeflectorScan     3       98   32   32   32
+
   Human                                 DEJammer     0       69   51   22   22
   Human                                 DEJammer     1       73   32   32   32
 
@@ -426,6 +431,8 @@
   Human                                CRAssault     1       59   70   42   42
 
   Human                              CRDeflector     0       69   59   22   22
+
+  Human                          CRDeflectorScan     0       69   59   22   22
 
   Human                            DNSquadronCNC     0       59   41   42   42
   Human                            DNSquadronCNC     1       10   76   32   32
@@ -495,6 +502,11 @@
   Human                              DNDeflector     2       52   49   22   22
   Human                              DNDeflector     3       86   49   22   22
 
+  Human                            DNDeflectorEW     0       37   76   32   32
+  Human                            DNDeflectorEW     1       91   76   32   32
+  Human                            DNDeflectorEW     2       52   49   22   22
+  Human                            DNDeflectorEW     3       86   49   22   22
+
   Human                           DNFusionS-Node     0       39   10   32   32
   Human                           DNFusionS-Node     1       89   10   32   32
   Human                           DNFusionS-Node     2       49   54   22   22
@@ -517,6 +529,10 @@
  Tarkas                              DEDeflector     0       39   50   22   22
  Tarkas                              DEDeflector     1       99   50   22   22
  Tarkas                              DEDeflector     2       69   50   22   22
+
+ Tarkas                          DEDeflectorScan     0       39   50   22   22
+ Tarkas                          DEDeflectorScan     1       99   50   22   22
+ Tarkas                          DEDeflectorScan     2       69   50   22   22
 
  Tarkas                                 DEJammer     0       51   25   22   22
  Tarkas                                 DEJammer     1       88   26   22   22
@@ -603,6 +619,8 @@
 
  Tarkas                              CRDeflector     0       64   36   32   32
 
+ Tarkas                          CRDeflectorScan     0       64   36   32   32
+
  Tarkas                             CRHammerHead     0       69   33   22   22
  Tarkas                             CRHammerHead     1       34   61   32   32
  Tarkas                             CRHammerHead     2       94   62   32   32
@@ -629,6 +647,9 @@
 
   Hiver                              DEDeflector     0       69   40   22   22
   Hiver                              DEDeflector     1       69   32   32   32
+
+  Hiver                          DEDeflectorScan     0       69   40   22   22
+  Hiver                          DEDeflectorScan     1       69   32   32   32
 
   Hiver                                 DEJammer     0       69   35   22   22
   Hiver                                 DEJammer     1       70   32   32   32
@@ -760,6 +781,8 @@
   Hiver                               CRDeepScan     0       64   77   32   32
 
   Hiver                              CRDeflector     0       64   77   32   32
+
+  Hiver                          CRDeflectorScan     0       64   77   32   32
 
   Hiver                             CRHammerhead     0       64   35   32   32
   Hiver                             CRHammerhead     1       33   68   32   32
@@ -916,6 +939,11 @@
  Tarkas                              DNDeflector     2      104   44   32   32
  Tarkas                              DNDeflector     3       59   32   42   42
 
+ Tarkas                            DNDeflectorEW     0       64   78   32   32
+ Tarkas                            DNDeflectorEW     1       23   44   32   32
+ Tarkas                            DNDeflectorEW     2      104   44   32   32
+ Tarkas                            DNDeflectorEW     3       59   32   42   42
+
  Tarkas                       DNFusionHyperdrive     0       34   29   22   22
  Tarkas                       DNFusionHyperdrive     1      104   29   22   22
  Tarkas                       DNFusionHyperdrive     2       44   54   32   32
@@ -1012,6 +1040,10 @@
   Hiver                              DNDeflector     1       89   77   32   32
   Hiver                              DNDeflector     2       59   25   42   42
 
+  Hiver                            DNDeflectorEW     0       39   77   32   32
+  Hiver                            DNDeflectorEW     1       89   77   32   32
+  Hiver                            DNDeflectorEW     2       59   25   42   42
+
   Hiver                                 DNFusion     0       42   19   32   32
   Hiver                                 DNFusion     1       86   20   32   32
   Hiver                                 DNFusion     2       59   55   42   42
@@ -1089,6 +1121,11 @@
    Liir                              DEDeflector     1       69   48   22   22
    Liir                              DEDeflector     2       42   46   32   32
    Liir                              DEDeflector     3       89   47   32   32
+
+   Liir                          DEDeflectorScan     0       69   17   22   22
+   Liir                          DEDeflectorScan     1       69   48   22   22
+   Liir                          DEDeflectorScan     2       42   46   32   32
+   Liir                          DEDeflectorScan     3       89   47   32   32
 
    Liir                                 DEJammer     0       69   22   22   22
    Liir                                 DEJammer     1       49   49   22   22
@@ -1469,6 +1506,12 @@
    Liir                              DNDeflector     3       99    5   22   22
    Liir                              DNDeflector     4       39    5   22   22
 
+   Liir                            DNDeflectorEW     0       59   36   42   42
+   Liir                            DNDeflectorEW     1       64    3   32   32
+   Liir                            DNDeflectorEW     2       64   79   32   32
+   Liir                            DNDeflectorEW     3       99    5   22   22
+   Liir                            DNDeflectorEW     4       39    5   22   22
+
    Liir                  DNAntimatterFlickerWarp     0       59   64   42   42
    Liir                  DNAntimatterFlickerWarp     1       64    3   32   32
    Liir                  DNAntimatterFlickerWarp     2       26   15   32   32
@@ -1627,6 +1670,9 @@
 
    Liir                              CRDeflector     0       69   57   22   22
    Liir                              CRDeflector     1       69   85   22   22
+
+   Liir                          CRDeflectorScan     0       69   57   22   22
+   Liir                          CRDeflectorScan     1       69   85   22   22
 
    Liir                             CRHammerHead     0       38   46   32   32
    Liir                             CRHammerHead     1       91   46   32   32
@@ -1799,6 +1845,10 @@
    Zuul                              DEDeflector     0       69   30   22   22
    Zuul                              DEDeflector     1       89   54   22   22
    Zuul                              DEDeflector     2       69    6   22   22
+
+   Zuul                          DEDeflectorScan     0       69   30   22   22
+   Zuul                          DEDeflectorScan     1       89   54   22   22
+   Zuul                          DEDeflectorScan     2       69    6   22   22
 
    Zuul                                  DEScout     0       99   47   22   22
    Zuul                                  DEScout     1       39   47   22   22
@@ -2034,6 +2084,10 @@
    Zuul                              CRDeflector     0       74   26   32   32
    Zuul                              CRDeflector     1       64   64   32   32
    Zuul                              CRDeflector     2       34    1   32   32
+
+   Zuul                          CRDeflectorScan     0       74   26   32   32
+   Zuul                          CRDeflectorScan     1       64   64   32   32
+   Zuul                          CRDeflectorScan     2       34    1   32   32
 
    Zuul                             CRHammerHead     0       42   69   32   32
    Zuul                             CRHammerHead     1       84   75   32   32
@@ -2280,6 +2334,13 @@
    Zuul                              DNDeflector     3       83   46   32   32
    Zuul                              DNDeflector     4       83    2   42   42
    Zuul                              DNDeflector     5       35    2   42   42
+
+   Zuul                            DNDeflectorEW     0       83   80   32   32
+   Zuul                            DNDeflectorEW     1       46   80   32   32
+   Zuul                            DNDeflectorEW     2       46   46   32   32
+   Zuul                            DNDeflectorEW     3       83   46   32   32
+   Zuul                            DNDeflectorEW     4       83    2   42   42
+   Zuul                            DNDeflectorEW     5       35    2   42   42
 
    Zuul                             DNAntimatter     0       42    2   32   32
    Zuul                             DNAntimatter     1      120    1   32   32
@@ -2703,6 +2764,9 @@ Morrigi                               DECloaking     0       64   10   32   32
 Morrigi                              DEDeflector     0       94    5   22   22
 Morrigi                              DEDeflector     1       44    5   22   22
 
+Morrigi                          DEDeflectorScan     0       94    5   22   22
+Morrigi                          DEDeflectorScan     1       44    5   22   22
+
 Morrigi                                 DEColony     0       54   23   22   22
 Morrigi                                 DEColony     1       84   22   22   22
 
@@ -2985,6 +3049,10 @@ Morrigi                              CRMinelayer     4       59   31   42   42
 Morrigi                              CRDeflector     0       46   69   22   22
 Morrigi                              CRDeflector     1       69   49   22   22
 Morrigi                              CRDeflector     2       92   70   22   22
+
+Morrigi                          CRDeflectorScan     0       46   69   22   22
+Morrigi                          CRDeflectorScan     1       69   49   22   22
+Morrigi                          CRDeflectorScan     2       92   70   22   22
 
 Morrigi                             CRHammerHead     0       69   14   22   22
 Morrigi                             CRHammerHead     1       64   39   32   32
@@ -3416,6 +3484,13 @@ Morrigi                              DNDeflector     2       12   62   22   22
 Morrigi                              DNDeflector     3      126   61   22   22
 Morrigi                              DNDeflector     4       54    3   22   22
 Morrigi                              DNDeflector     5       84    3   22   22
+
+Morrigi                            DNDeflectorEW     0       94   28   32   32
+Morrigi                            DNDeflectorEW     1       34   28   32   32
+Morrigi                            DNDeflectorEW     2       12   62   22   22
+Morrigi                            DNDeflectorEW     3      126   61   22   22
+Morrigi                            DNDeflectorEW     4       54    3   22   22
+Morrigi                            DNDeflectorEW     5       84    3   22   22
 
 Morrigi                          DNFusion_Carver     0       64    3   32   32
 Morrigi                          DNFusion_Carver     1       64   79   32   32

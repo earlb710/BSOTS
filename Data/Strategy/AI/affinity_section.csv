@@ -163,10 +163,13 @@ CRMining,any,miner
 DEJammer,any,missile_cm
 DEWildWeasel,any,missile_cm
 DEDeflector,any,missile_cm
+DEDeflectorScan,any,missile_cm
 DEPointDefence,any,missile_cm
 CRPointDefence,any,missile_cm
 CRDeflector,any,missile_cm
+CRDeflectorScan,any,missile_cm
 DNDeflector,any,missile_cm
+DNDeflectorEW,any,missile_cm
 CRProtectorate,liir,missile_cm
 DNProtectorate,liir,missile_cm
 DNEW,any,missile_cm
@@ -193,8 +196,11 @@ DNAIC,any,bal_aid
 
 # counter ballistics
 DEDeflector,any,bal_cm
+DEDeflectorScan,any,bal_cm
 CRDeflector,any,bal_cm
+CRDeflectorScan,any,bal_cm
 DNDeflector,any,bal_cm
+DNDeflectorEW,any,bal_cm
 CRProtectorate,liir,bal_cm
 DNProtectorate,liir,bal_cm
 
@@ -231,6 +237,7 @@ CRExtendedRange,zuul,scout
 CRExtendedRange,morrigi,scout
 DEDeepScan,any,scout
 CRDeepScan,any,scout
+CRDeflectorScan,any,scout
 
 # planetary conquest
 CRAssault,any,planet_attack
@@ -298,6 +305,7 @@ DNFlagship,any,cnc_aid
 # jammers
 DEJammer,any,jammer_aid
 DNEW,any,jammer_aid
+DNDeflectorEW,any,jammer_aid
 CREW,any,jammer_aid
 
 # repair
@@ -307,8 +315,11 @@ DNSupport,any,repair_aid
 
 # sensors
 DEDeepScan,any,sensor_aid
+DEDeflectorScan,any,sensor_aid
 CRDeepScan,any,sensor_aid
+CRDeflectorScan,any,sensor_aid
 DNEW,any,sensor_aid
+DNDeflectorEW,any,sensor_aid
 CREW,any,sensor_aid
 
 # cloaking

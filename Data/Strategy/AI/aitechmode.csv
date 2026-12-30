@@ -364,6 +364,10 @@ SLD_ImpClk,e
 SLD_ImpClk,w
 SLD_ClkStrafe,e
 SLD_ClkStrafe,w
+SLD_DefScan,e
+SLD_DefScan,w
+SLD_DefEWAR,e
+SLD_DefEWAR,w
 IND_StlthArm,e
 IND_StlthArm,w
 #################### Weapon Aids ####################
