@@ -111,4 +111,19 @@ shipsection
 			max_inclination 90
 		}
 	}
+
+	bank
+	{
+		turretclass standard
+		turretsize medium
+
+		mount
+		{
+			node MediumGunNode01
+			min_azimuth -135
+			max_azimuth 135
+			min_inclination -3
+			max_inclination 90
+		}
+	}
 }

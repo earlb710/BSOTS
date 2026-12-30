@@ -11,6 +11,7 @@ Current version: 5.0
       - [Maintenance and ship costs](#maintenance-and-ship-costs)
       - [Weapon balance](#weapon-balance)
       - [Drone health](#drone-health)
+      - [Liir cloaking ships](#liir-cloaking-ships)
       - [System Killer, Puppet Master and Locusts](#system-killer-puppet-master-and-locusts)
       - [Computer players](#computer-players)
       - [Other fixes](#other-fixes)
@@ -142,6 +143,11 @@ Prices:
 | Morrigi | 624                       | 900                       |
 | Tarkas  | 720                       | 990                       |
 | Zuul    | 376                       | 780                       |
+
+#### Liir cloaking ships
+- The destroyer Cloaking section now has one medium and one small gun (was one medium).
+- The cruiser Cloaking section now has one medium and four small guns (was four small).
+- Existing designs need to be redesigned to use the new guns.
 
 #### System Killer, Puppet Master and Locusts
 - The Puppet Master and the Locusts appear from turn 200 (was 150).

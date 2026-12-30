@@ -72,4 +72,19 @@ shipsection
 			max_inclination 90
 		}
 	}
+
+	bank
+	{
+		turretclass standard
+		turretsize small
+
+		mount
+		{
+			node LightGunNode01
+			min_azimuth -150
+			max_azimuth 150
+			min_inclination -3
+			max_inclination 90
+		}
+	}
 }
