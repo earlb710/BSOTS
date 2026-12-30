@@ -177,3 +177,4 @@
 176	DEDeflectorScan.shipsection
 177	CRDeflectorScan.shipsection
 178	DNDeflectorEW.shipsection
+179	DEGate.shipsection

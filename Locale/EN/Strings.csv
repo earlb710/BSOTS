@@ -2767,6 +2767,8 @@ TECHNAME_DRV_Flicker,FlickerDrive
 TECHDESC_DRV_Flicker,"The ultimate refinement of stutterwarp tech results in a drive that actually ports the ship so fast and precisely, it has a chance to slip between enemy shots while moving"
 TECHNAME_DRV_McrFlkr,Micro-FlickerDrive
 TECHDESC_DRV_McrFlkr,This miniature flicker drive can be fitted to missiles allowing them the same chance of weapons fire to pass right through them.
+TECHNAME_DRV_GateTst,Experimental Gates
+TECHDESC_DRV_GateTst,"A test of Hiver gates for Humans. Gives you Teleport Gate at once, and allows a destroyer gate ship."
 TECHNAME_DRV_TpGate,Teleport Gate
 TECHDESC_DRV_TpGate,The technology Hivers use to teleport their ships instantaneously from system to system. Allows instant strategic map movement for Hiver ships between star systems that both have gates.
 TECHNAME_DRV_GatAmp,Gate Amplifiers
