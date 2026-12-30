@@ -2768,7 +2768,7 @@ TECHDESC_DRV_Flicker,"The ultimate refinement of stutterwarp tech results in a d
 TECHNAME_DRV_McrFlkr,Micro-FlickerDrive
 TECHDESC_DRV_McrFlkr,This miniature flicker drive can be fitted to missiles allowing them the same chance of weapons fire to pass right through them.
 TECHNAME_DRV_GateNet,Gate Adaptation
-TECHDESC_DRV_GateNet,"Adapts Hiver teleport gates for our own fleets. Gives us Teleport Gate at once, and allows a destroyer gate ship. Each gate adds 4 to what our gates can carry at one time, half as much as a Hiver gate with Gate Amplifiers. A destroyer uses 1, a cruiser 6 and a dreadnought 12."
+TECHDESC_DRV_GateNet,"Adapts Hiver teleport gates for our own fleets. Gives us Teleport Gate at once, and allows a destroyer gate ship. The gates are very expensive to build and maintain. Each one adds 100 to what our gates can carry at one time, but only 4 without the 4GB version of the game. A destroyer uses 1, a cruiser 6 and a dreadnought 12."
 TECHNAME_DRV_TpGate,Teleport Gate
 TECHDESC_DRV_TpGate,The technology Hivers use to teleport their ships instantaneously from system to system. Allows instant strategic map movement for Hiver ships between star systems that both have gates.
 TECHNAME_DRV_GatAmp,Gate Amplifiers
@@ -3697,7 +3697,7 @@ SECTIONDESC_DEFusionR-Node,"Maintenance: 300. Improvements to the focusing of th
 SECTIONDESC_DEFusion,"Maintenance: 300. A marked improvement over Fission drives, Fusion drives provide a greater strategic range and maneuvering speed."
 SECTIONDESC_DEFusionImpStutterWarp,Maintenance: 300. The cycling computers in this drive section are so efficient in their control of stutter teleportation that it is possible for enemy fire to pass through the ship.
 SECTIONDESC_DEFusionStutterWarp,"Maintenance: 300. By teleporting an entire ship an imperceptible distance, the Stutter Drive are an inertia-free drive system, limited only by the availability of power and the ability of the system to cycle."
-SECTIONDESC_DEGate,"Maintenance: 300 for Hivers, 600 for other races. The Gatekeeper ships give the Hivers wings, allowing instant transport across the gate network. Each gate deployed increases the power of the network, allowing more ships to access the web at once. Deploying Gates takes time however, and must be kept safe for two years before the brethren reinforcements can arrive."
+SECTIONDESC_DEGate,"Maintenance: 300 for Hivers, 50000 for other races. The Gatekeeper ships give the Hivers wings, allowing instant transport across the gate network. Each gate deployed increases the power of the network, allowing more ships to access the web at once. Deploying Gates takes time however, and must be kept safe for two years before the brethren reinforcements can arrive."
 SECTIONDESC_DEHammerHead,"Maintenance: 250. This section is outfitted with additional weapons and improved maneuvering for better combat responsiveness."
 SECTIONDESC_DEJammer,"Maintenance: 300. Sophisticated electronic warfare systems allow Jammer ships to obfuscate themselves and nearby ships on enemy sensors in combat. As well, they can mask the composition and size of fleets traveling from system to system."
 SECTIONDESC_DELongRangeFission,Maintenance: 300. More efficient use of the Fission power plant gives Hiver ships a greater strategic range.
