@@ -2905,6 +2905,8 @@ TECHNAME_SLD_Clk,Cloaking Device
 TECHDESC_SLD_Clk,"Cloaked ships are invisible to stratgic and tactical sensors. However, ships must decloak before they may fire any weapons."
 TECHNAME_SLD_ImpClk,Improved Cloaking
 TECHDESC_SLD_ImpClk,"Similar in effect to basic cloaking technology, however ships with advanced cloaking can fire their weapons while cloaking is engaged."
+TECHNAME_SLD_ClkStrafe,Strafe Cloaking
+TECHDESC_SLD_ClkStrafe,"Fits a cloaking generator into the strafe bridge. The new cruiser bridge carries the full set of strafe guns and can cloak. The ship must still decloak to fire until Improved Cloaking is researched."
 TECHNAME_SLD_MkOne,Rapid Shields
 TECHDESC_SLD_MkOne,"An implementation of general shield field technology which favors rapid regeneration of the field whenever it is brought down by weapon fire. However, this version of the shield is much weaker than its heavy cousin."
 TECHNAME_SLD_MkTwo,Very Rapid Shields
@@ -3507,6 +3509,7 @@ SECTIONNAME_CRDisruptor,Reflector Generator
 SECTIONNAME_CRAbsorber,Energy Absorber Array
 SECTIONNAME_CRHammerHead,Battle
 SECTIONNAME_CRStrafe,Strafe
+SECTIONNAME_CRStrafeCloaking,"Strafe, Cloaking"
 
 # CR Missions
 SECTIONNAME_CRBattle,Battle
@@ -6118,6 +6121,7 @@ SECTIONDESC_CRBlazer,"Maintenance: 3000. This section is dedicated completely to
 SECTIONDESC_DNBlazer,"Maintenance: 15000. This section is dedicated completely to heavy combat beams. While it is designed to deliver a devastating anti-capital ship attack, the intense power demands means a reduction in heavy turret based weapon systems."
 SECTIONDESC_DEStrafe,"Maintenance: 350. Advancements in construction techniques have allowed engineers to support standard weapons in a direct fire mount. Without the bulky turret systems, a command section can now mount more light weapons but only in forward directed mounts which lends itself to high speed strafing attacks by captains."
 SECTIONDESC_CRStrafe,"Maintenance: 3500. Advancements in construction techniques have allowed engineers to support standard weapons in a direct fire mount. Without the bulky turret systems, a command section can now mount more medium weapons but only in forward directed mounts which lends itself to high speed strafing attacks by captains."
+SECTIONDESC_CRStrafeCloaking,"Maintenance: 6000. A strafe bridge with a built-in cloaking generator. It carries the same forward-firing guns as the Strafe bridge, and lets the ship approach unseen. It must decloak to fire until Improved Cloaking is researched."
 SECTIONDESC_CRProtectorate,"Maintenance: 3000. This advanced shield projector section can surround nearby smaller starships with their own complete shield. Warning: Should any shielded ship get too far away from the protectorate unit, its shield will drop."
 SECTIONDESC_DNProtectorate,"Maintenance: 15000. This advanced shield projector section can surround nearby smaller starships with their own complete Shield. Warning: Should any shielded ship get too far away from the protectorate unit, its shield will drop."
 SECTIONDESC__AsteroidMonitor,"The Neo-Monitor is smaller and less heavily armoured than the ancient Morrigi Asteroid bases they were adapted from, but it does allow for the placement of modern weapons."

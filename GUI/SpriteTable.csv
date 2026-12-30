@@ -1357,6 +1357,7 @@ TECHICON_SLD_ErgAb,TechTree\EnergyAbsorbers.tga,0,0,64,64
 TECHICON_SLD_Focus,TechTree\Focused_Shielding.tga,0,0,64,64
 TECHICON_SLD_GrvShld,TechTree\GravShield.tga,0,0,64,64
 TECHICON_SLD_ImpClk,TechTree\ImprovedCloaking.tga,0,0,64,64
+TECHICON_SLD_ClkStrafe,TechTree\StrafeCloaking.tga,0,0,64,64
 TECHICON_SLD_Intang,TechTree\Intangibility.tga,0,0,64,64
 TECHICON_SLD_Magni,TechTree\shield_magnifier.tga,0,0,64,64
 TECHICON_SLD_MesShld,TechTree\MesonShield.tga,0,0,64,64
@@ -1680,6 +1681,7 @@ TECHSHIP_CRPropaganda,TechTree\ShipArt\%s_CR_Mission.tga,0,0,256,128
 TECHSHIP_CRProtectorate,TechTree\ShipArt\%s_CRDN_Mission.tga,0,0,256,128
 TECHSHIP_CRSatellite,TechTree\ShipArt\CR_Satellite.tga,0,0,256,128
 TECHSHIP_CRStrafe,TechTree\ShipArt\%s_CR_Helm.tga,0,0,256,128
+TECHSHIP_CRStrafeCloaking,TechTree\ShipArt\%s_CR_Helm.tga,0,0,256,128
 TECHSHIP_CRTorpedo,TechTree\ShipArt\%s_CR_Mission.tga,0,0,256,128
 TECHSHIP_CRTorpedoPlatform,TechTree\ShipArt\CR_DN_Satellite.tga,0,0,256,128
 TECHSHIP_CRWar,TechTree\ShipArt\%s_CR_Mission.tga,0,0,256,128

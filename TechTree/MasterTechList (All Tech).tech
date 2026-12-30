@@ -1322,6 +1322,7 @@ tech
 	requires	GRP_DECRDN		// can't allow for scouts unless we change the DE scount to have a cloaking bridge (currently it is cloaking mission)
 
 	allows		"SLD_ImpClk		RP:0"
+	allows		"SLD_ClkStrafe	RP:0"
 
 	ship
 	{
@@ -7173,5 +7174,23 @@ tech
 	strategy
 	{
 		inc TECHBEN_DEFENCEPIRATE
+	}
+}
+
+tech
+{
+	name		"SLD_ClkStrafe"	// Strafe Cloaking
+	threat		2
+
+	requires	"SLD_Clk"
+	requires	"IND_CRStrafe"
+
+	ship
+	{
+		section CRStrafeCloaking
+	}
+	strategy
+	{
+		inc TECHBEN_FIREPOWER
 	}
 }

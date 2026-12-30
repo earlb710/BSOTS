@@ -39,6 +39,11 @@
 			Zuul: 520 (was 272), Advanced 1,040 (was 544)
 		Bomber and Minelayer drones: Hiver 1,200 (was 960), Liir 840 (was 480), Morrigi 900 (was 624), Tarkas 990 (was 720), Zuul 780 (was 376). Humans stay at 960.
 
+	Strafe Cloaking bridge:
+		New cruiser bridge for every race: "Strafe, Cloaking". It has the same guns as that race's Strafe bridge, and it can cloak. The ship must decloak to fire until Improved Cloaking is researched.
+		New tech: Strafe Cloaking. It costs 20,000 research and needs both Cloaking Device and Strafe Engineering.
+		The bridge costs 6,000 maintenance, and its build price is the Strafe and Cloaking bridges added together.
+
 	Liir cloaking ships:
 		The destroyer Cloaking section now has one medium and one small gun (was one medium).
 		The cruiser Cloaking section now has one medium and four small guns (was four small).

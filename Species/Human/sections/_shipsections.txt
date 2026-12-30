@@ -173,3 +173,4 @@
 172	_Spy.shipsection
 173	DEColonySuspended.shipsection
 174	DEFreighterQ.shipsection
+175	CRStrafeCloaking.shipsection

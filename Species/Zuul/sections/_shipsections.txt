@@ -151,3 +151,4 @@
 150	_DroneMineLayer.shipsection
 151	_Spy.shipsection
 152	_ZuulAssaultShuttle.shipsection
+153	CRStrafeCloaking.shipsection

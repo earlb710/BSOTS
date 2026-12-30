@@ -4219,6 +4219,10 @@ Morrigi                              _DroneMineLayer 0       59   29   42   42
   Human                                 CRStrafe     1       34    1   32   32
   Human                                 CRStrafe     2       67    1   32   32
 
+  Human                         CRStrafeCloaking     0       64   49   32   32
+  Human                         CRStrafeCloaking     1       34    1   32   32
+  Human                         CRStrafeCloaking     2       67    1   32   32
+
   Hiver                                DEPursuit     0       69   49   22   22
   Hiver                                DEPursuit     1       69   22   22   22
 
@@ -4273,6 +4277,10 @@ Morrigi                              _DroneMineLayer 0       59   29   42   42
   Hiver                                 CRStrafe     0       64   59   32   32
   Hiver                                 CRStrafe     1       34    1   32   32
   Hiver                                 CRStrafe     2       67    1   32   32
+
+  Hiver                         CRStrafeCloaking     0       64   59   32   32
+  Hiver                         CRStrafeCloaking     1       34    1   32   32
+  Hiver                         CRStrafeCloaking     2       67    1   32   32
 
  Tarkas                   _HunterShip_Antimatter     0       69    0   22   22
  Tarkas                   _HunterShip_Antimatter     1       15   38   32   32
@@ -4346,6 +4354,12 @@ Morrigi                              _DroneMineLayer 0       59   29   42   42
  Tarkas                                 CRStrafe     3      100    1   32   32
  Tarkas                                 CRStrafe     4        1   34   32   32
 
+ Tarkas                         CRStrafeCloaking     0       69   50   22   22
+ Tarkas                         CRStrafeCloaking     1       64   75   32   32
+ Tarkas                         CRStrafeCloaking     2       67    1   32   32
+ Tarkas                         CRStrafeCloaking     3      100    1   32   32
+ Tarkas                         CRStrafeCloaking     4        1   34   32   32
+
  Tarkas                                DEPursuit     0       69   53   22   22
  Tarkas                                DEPursuit     1       69   26   22   22
 
@@ -4400,6 +4414,10 @@ Morrigi                              _DroneMineLayer 0       59   29   42   42
    Liir                                 CRStrafe     0       64   76   32   32
    Liir                                 CRStrafe     1       69   50   22   22
    Liir                                 CRStrafe     2       72    6   22   22
+
+   Liir                         CRStrafeCloaking     0       64   76   32   32
+   Liir                         CRStrafeCloaking     1       69   50   22   22
+   Liir                         CRStrafeCloaking     2       72    6   22   22
 
    Liir                                DEPursuit     0       93   20   22   22
    Liir                                DEPursuit     1       45   20   22   22
@@ -4458,6 +4476,11 @@ Morrigi                                 CRStrafe     1       69   49   22   22
 Morrigi                                 CRStrafe     2       67    1   32   32
 Morrigi                                 CRStrafe     3      105    6   22   22
 
+Morrigi                         CRStrafeCloaking     0       64   73   32   32
+Morrigi                         CRStrafeCloaking     1       69   49   22   22
+Morrigi                         CRStrafeCloaking     2       67    1   32   32
+Morrigi                         CRStrafeCloaking     3      105    6   22   22
+
    Zuul                                DEPursuit     0       95   11   22   22
    Zuul                                DEPursuit     1       95   35   22   22
    Zuul                                DEPursuit     2       40   44   22   22
@@ -4507,6 +4530,11 @@ Morrigi                                 CRStrafe     3      105    6   22   22
    Zuul                                 CRStrafe     1       34    1   32   32
    Zuul                                 CRStrafe     2       67    1   32   32
    Zuul                                 CRStrafe     3      100    1   32   32
+
+   Zuul                         CRStrafeCloaking     0       64   69   32   32
+   Zuul                         CRStrafeCloaking     1       34    1   32   32
+   Zuul                         CRStrafeCloaking     2       67    1   32   32
+   Zuul                         CRStrafeCloaking     3      100    1   32   32
 
   Human                         _AsteroidMonitor     0        0    0   42   42
   Human                         _AsteroidMonitor     1      119    0   42   42

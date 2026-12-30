@@ -11,6 +11,7 @@ Current version: 5.0
       - [Maintenance and ship costs](#maintenance-and-ship-costs)
       - [Weapon balance](#weapon-balance)
       - [Drone health](#drone-health)
+      - [Strafe Cloaking bridge](#strafe-cloaking-bridge)
       - [Liir cloaking ships](#liir-cloaking-ships)
       - [System Killer, Puppet Master and Locusts](#system-killer-puppet-master-and-locusts)
       - [Computer players](#computer-players)
@@ -143,6 +144,21 @@ Prices:
 | Morrigi | 624                       | 900                       |
 | Tarkas  | 720                       | 990                       |
 | Zuul    | 376                       | 780                       |
+
+#### Strafe Cloaking bridge
+- New cruiser bridge for every race: "Strafe, Cloaking". It has the same guns as that race's Strafe bridge, and it can cloak.
+- It has its own new tech, Strafe Cloaking, which costs 20,000 research and needs both Cloaking Device and Strafe Engineering.
+- The ship must decloak to fire until Improved Cloaking is researched.
+- It costs 6,000 maintenance (Strafe is 3,500 and Cloaking is 5,000). Its build price is the Strafe and Cloaking bridges added together.
+
+| Race    | Strafe | Cloaking | Strafe, Cloaking |
+| ------- | ------ | -------- | ---------------- |
+| Hiver   | 20,000 | 50,000   | 70,000           |
+| Human   | 16,000 | 40,000   | 56,000           |
+| Liir    | 15,000 | 30,000   | 45,000           |
+| Morrigi | 20,000 | 33,000   | 53,000           |
+| Tarkas  | 13,000 | 50,000   | 63,000           |
+| Zuul    | 14,000 | 38,000   | 52,000           |
 
 #### Liir cloaking ships
 - The destroyer Cloaking section now has one medium and one small gun (was one medium).

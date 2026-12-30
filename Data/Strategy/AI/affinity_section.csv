@@ -73,6 +73,7 @@ CRBarrage,any,default
 DNBarrage,any,default
 DECloaking,any,default
 CRCloaking,any,default
+CRStrafeCloaking,any,default
 CRProjector,any,default
 DNProjector,any,default
 DEDrone,any,default
@@ -313,6 +314,7 @@ CREW,any,sensor_aid
 # cloaking
 DECloaking,any,cloaking_aid
 CRCloaking,any,cloaking_aid
+CRStrafeCloaking,any,cloaking_aid
 
 # stations
 DNStationCommand,any,station_command
