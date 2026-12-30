@@ -185,7 +185,7 @@ The build price is the two existing sections added together:
 #### Gates for all races
 - New tech for every race except the Hiver: Gate Adaptation. It costs 150,000 research, needs Antimatter, and has its own icon.
 - It gives you Teleport Gate at once, and allows a destroyer gate ship, the Gatekeeper. It costs 30,000 like the Hiver one, and 600 maintenance (the Hiver one is 300). It uses the Hiver model.
-- Each gate you deploy lets 4 ships travel. That is half of what Hiver gates allow with Gate Amplifiers (8). Only the Hiver can get Gate Amplifiers, the cruiser gate and Farcasting.
+- Each gate you deploy adds 4 to what your gates can carry at one time. A destroyer uses 1, a cruiser 6 and a dreadnought 12, so two gates (8) can carry one cruiser and two destroyers. Hiver gates add 8 each with Gate Amplifiers. Only the Hiver can get Gate Amplifiers, the cruiser gate and Farcasting.
 - The Hiver still start with gates, and theirs are unchanged.
 - If a fleet is too big for your gates, it may not be able to travel straight between two systems that both have your gates. Split the fleet, or stop at a system without a gate on the way.
 
