@@ -4,7 +4,7 @@ shipsection
 	socket_aft				EngineNode
 	socket_fore				CommandNode
 
-	requires				DRV_TpGate		// test: Human gate ship, using the Hiver model
+	requires				DRV_TpGate		// uses the Hiver gate model
 
 	section_type			mission
 	section_class			destroyer
@@ -12,9 +12,9 @@ shipsection
 
 	health					2400
 	mass					5000
-	cost					10000
-	maintenance_cost		300
-	cpoints					1600
+	cost					30000
+	maintenance_cost		600
+	cpoints					4600
 
 //	section_lod_type		1	// 1 for guns visible further, 0 for regular distance
 	view_dist				20000		// note: neither of these do squat until after you've already detected (seen) the ship.  So... whatever

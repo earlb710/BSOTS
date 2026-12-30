@@ -49,6 +49,10 @@
 		New tech: Deflector Electronic Warfare. It costs 75,000 research and needs Deflector Field and Advanced Electronic Warfare. It allows a dreadnought bridge (27,500 maintenance) for every race.
 		Each has the guns and speed of that race's existing Deflector section, and its build price is the two existing sections added together.
 
+	Gates for all races:
+		New tech for every race except the Hiver: Gate Adaptation. It costs 150,000 research and needs Antimatter. It gives Teleport Gate at once and allows a destroyer gate ship (30,000 to build, 600 maintenance).
+		Each gate lets 4 ships travel, half of the 8 that Hiver gates allow with Gate Amplifiers. Gate Amplifiers, the cruiser gate and Farcasting stay Hiver only. Hiver gates are unchanged.
+
 	Liir cloaking ships:
 		The destroyer Cloaking section now has one medium and one small gun (was one medium).
 		The cruiser Cloaking section now has one medium and four small guns (was four small).

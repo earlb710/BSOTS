@@ -139,7 +139,6 @@ tech
 	name		"DRV_Node"
 
 	allows		"DRV_NodFoc		RP:0"
-	allows		"DRV_GateTst	RP:0"	// test: gates for Humans
 
 	ship
 	{
@@ -223,7 +222,7 @@ tech
 {
 	name		"DRV_TpGate"
 
-	allows		"DRV_GatAmp		RP:0	Human:0 	Zuul:100 	Hiver:100 	Tarkas:100 	Liir:100 	Morrigi:100"
+	allows		"DRV_GatAmp		RP:0	Human:0 	Zuul:0 	Hiver:100 	Tarkas:0 	Liir:0 	Morrigi:0"	// Hiver only, so their gates stay better
 
 	ship
 	{
@@ -1768,6 +1767,7 @@ tech
 	allows		"SLD_Proj		RP:0	Human:100 	Zuul:100 	Hiver:100 	Tarkas:100 	Liir:100 	Morrigi:100"
 	allows		"WEP_AmTrp		RP:0	Human:100 	Zuul:100 	Hiver:100 	Tarkas:100 	Liir:100 	Morrigi:100"
 	allows		"WEP_AmCan		RP:0	Human:100 	Zuul:100 	Hiver:100 	Tarkas:100 	Liir:100 	Morrigi:100"
+	allows		"DRV_GateNet	RP:0	Human:100 	Zuul:100 	Hiver:0 	Tarkas:100 	Liir:100 	Morrigi:100"
 
 	ship
 	{
@@ -7239,10 +7239,11 @@ tech
 
 tech
 {
-	name		"DRV_GateTst"	// Experimental Gates (test: gates for Humans)
+	name		"DRV_GateNet"	// Gate Adaptation: gates for the races that aren't Hiver
+	threat		2
 
 	// gate capacity comes from DRV_TpGate itself, so this hands it over for free
-	allows		"DRV_TpGate	RP:0	Human:100 	Zuul:0 	Hiver:0 	Tarkas:0 	Liir:0 	Morrigi:0"
+	allows		"DRV_TpGate	RP:0	Human:100 	Zuul:100 	Hiver:0 	Tarkas:100 	Liir:100 	Morrigi:100"
 
 	strategy
 	{

@@ -13,6 +13,7 @@ Current version: 5.0
       - [Drone health](#drone-health)
       - [Strafe Cloaking bridge](#strafe-cloaking-bridge)
       - [Combined deflector sections](#combined-deflector-sections)
+      - [Gates for all races](#gates-for-all-races)
       - [Liir cloaking ships](#liir-cloaking-ships)
       - [System Killer, Puppet Master and Locusts](#system-killer-puppet-master-and-locusts)
       - [Computer players](#computer-players)
@@ -180,6 +181,13 @@ The build price is the two existing sections added together:
 | Morrigi | 20,900    | 49,500  | 495,000     |
 | Tarkas  | 20,333    | 40,333  | 485,000     |
 | Zuul    | 17,000    | 44,000  | 530,000     |
+
+#### Gates for all races
+- New tech for every race except the Hiver: Gate Adaptation. It costs 150,000 research, needs Antimatter, and has its own icon.
+- It gives you Teleport Gate at once, and allows a destroyer gate ship, the Gatekeeper. It costs 30,000 like the Hiver one, and 600 maintenance (the Hiver one is 300). It uses the Hiver model.
+- Each gate you deploy lets 4 ships travel. That is half of what Hiver gates allow with Gate Amplifiers (8). Only the Hiver can get Gate Amplifiers, the cruiser gate and Farcasting.
+- The Hiver still start with gates, and theirs are unchanged.
+- If a fleet is too big for your gates, it may not be able to travel straight between two systems that both have your gates. Split the fleet, or stop at a system without a gate on the way.
 
 #### Liir cloaking ships
 - The destroyer Cloaking section now has one medium and one small gun (was one medium).

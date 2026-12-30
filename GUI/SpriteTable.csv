@@ -1287,7 +1287,7 @@ TECHICON_DRV_Rmscps,TechTree\Ramscoop.tga,0,0,64,64
 TECHICON_DRV_SmlFus,TechTree\SmallScaleFusionDrive.tga,0,0,64,64
 TECHICON_DRV_StrWrp,TechTree\StutterWarp.tga,0,0,64,64
 TECHICON_DRV_TpGate,TechTree\TeleportGates.tga,0,0,64,64
-TECHICON_DRV_GateTst,TechTree\TeleportGates.tga,0,0,64,64
+TECHICON_DRV_GateNet,TechTree\LargeGateConstruction.tga,0,0,64,64
 TECHICON_DRV_VdCrv,TechTree\void_carver_drive.tga,0,0,64,64
 TECHICON_DRV_VdCtr,TechTree\void_cutter_drive.tga,0,0,64,64
 TECHICON_DRV_VdMstr,TechTree\void_mastery_drive.tga,0,0,64,64
