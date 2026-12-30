@@ -311,13 +311,14 @@ If you really want to switch around, make sure you have the correct file install
 If you switch them up, your game will become very odd, and you may crash the game.
 
 ## Letting the game use more memory
-The game can only use 2 GB of memory, and this mod's large planet textures use more of it than the original game's. On 64-bit Windows you can raise the limit to 4 GB:
+The game can only use 2 GB of memory, and this mod's high-resolution planet textures add to what it needs. On 64-bit Windows you can raise the limit to 4 GB:
 
 1. Copy `Make 4GB Version.cmd` into your Sword of the Stars folder, next to `Sword of the Stars.exe`.
 2. Double-click it. It makes a new program called `Sword of the Stars 4GB.exe`.
 3. Start that program to play. Steam's Play button still starts the original.
 
 The script copies your own game program and changes one setting in the copy. Your original is not changed. To undo it, delete the copy.
+
 ## External Links
 You can still mod the special effects using Kerberos' Apollo editor:
 [Apollo Fx Editor](url=https://www.mediafire.com/file/uotqxbabczk5dpz/Apollo.7z/file)
