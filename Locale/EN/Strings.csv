@@ -2768,7 +2768,7 @@ TECHDESC_DRV_Flicker,"The ultimate refinement of stutterwarp tech results in a d
 TECHNAME_DRV_McrFlkr,Micro-FlickerDrive
 TECHDESC_DRV_McrFlkr,This miniature flicker drive can be fitted to missiles allowing them the same chance of weapons fire to pass right through them.
 TECHNAME_DRV_GateNet,Gate Adaptation
-TECHDESC_DRV_GateNet,"Adapts Hiver teleport gates for our own fleets. Gives us Teleport Gate at once, and allows a gate station that works as soon as it is built. It is very expensive to build and maintain, and needs the 4GB version of the game. Each one adds 100 to what our gates can carry at one time. A destroyer uses 1, a cruiser 6 and a dreadnought 12."
+TECHDESC_DRV_GateNet,"Adapts Hiver teleport gates for our own fleets. Gives us Teleport Gate at once, and allows a gate station, an upgraded sensor station that works as a gate as soon as it is built. It is very expensive to build and maintain, and needs the 4GB version of the game. Each one adds 100 to what our gates can carry at one time. A destroyer uses 1, a cruiser 6 and a dreadnought 12."
 TECHNAME_DRV_TpGate,Teleport Gate
 TECHDESC_DRV_TpGate,The technology Hivers use to teleport their ships instantaneously from system to system. Allows instant strategic map movement for Hiver ships between star systems that both have gates.
 TECHNAME_DRV_GatAmp,Gate Amplifiers
@@ -5038,7 +5038,7 @@ SECTIONNAME_DNSTATIONSCIENCE,Science Station
 SECTIONNAME_DNStationGate,Gate Station
 SECTIONNAME_DNStationGate_Fore,Gate Station
 SECTIONNAME_DNStationGate_Aft,Gate Station
-SECTIONDESC_DNStationGate,"Maintenance: 50000. A sensor station with a teleport gate. The gate works as soon as the station is built, and adds 100 to what our gates can carry at one time. Our fleets can travel at once between any two systems with our gates. It takes the place of a sensor station, so a system can only have one of the two. Needs the 4GB version of the game."
+SECTIONDESC_DNStationGate,"Maintenance: 50000. An upgraded sensor station with longer sensor range and a teleport gate. The gate works as soon as the station is built, and adds 100 to what our gates can carry at one time. Our fleets can travel at once between any two systems with our gates. It takes the place of a sensor station, so a system can only have one of the two. Needs the 4GB version of the game."
 SECTIONDESC_DNStationGate_Aft,Gate Station
 SECTIONDESC_DNStationGate_Fore,Gate Station
 SECTIONNAME_DNSTATIONSENSOR,Sensor Station

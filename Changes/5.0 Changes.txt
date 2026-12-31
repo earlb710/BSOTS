@@ -50,7 +50,7 @@
 		Each has the guns and speed of that race's existing Deflector section, and its build price is the two existing sections added together.
 
 	Gates for all races:
-		New tech for every race except the Hiver: Gate Adaptation. It costs 150,000 research and needs Antimatter. It gives Teleport Gate at once and allows the Gate Station (750,000 to build, 50,000 maintenance), which uses the race's sensor station model and works as a gate as soon as it is built. A system can have a gate station or a sensor station, not both.
+		New tech for every race except the Hiver: Gate Adaptation. It costs 150,000 research and needs Antimatter and Sensor Station. It gives Teleport Gate at once and allows the Gate Station (750,000 to build, 50,000 maintenance), which uses the race's sensor station model and works as a gate as soon as it is built. It has about a third more sensor range than a sensor station, on the star map and in combat. A system can have a gate station or a sensor station, not both.
 		Gate stations need the 4 GB version made by Make 4GB Version.cmd. Each adds 100 to what the gates can carry at one time. A destroyer uses 1, a cruiser 6 and a dreadnought 12. Gate Amplifiers, the cruiser gate and Farcasting stay Hiver only. Hiver gates are unchanged.
 
 	Liir cloaking ships:

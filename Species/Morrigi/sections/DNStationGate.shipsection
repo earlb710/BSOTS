@@ -26,8 +26,8 @@ shipsection
 	// abilities
 	gateship			true		// a gate as soon as it is built (needs the 4 GB version)
 	station			sensors
-	scanrange 15
-	tacticalsensorrange 18200
+	scanrange 20
+	tacticalsensorrange 24300
 
 	explicit_command_section "DNStationGate_Fore"
 	explicit_engine_section "DNStationGate_Aft"

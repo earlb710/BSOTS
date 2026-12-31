@@ -183,10 +183,10 @@ The build price is the two existing sections added together:
 | Zuul    | 17,000    | 44,000  | 530,000     |
 
 #### Gates for all races
-- New tech for every race except the Hiver: Gate Adaptation. It costs 150,000 research, needs Antimatter, and has its own icon.
+- New tech for every race except the Hiver: Gate Adaptation. It costs 150,000 research, needs Antimatter and Sensor Station, and has its own icon.
 - It gives you Teleport Gate at once, and allows the Gate Station. It is a space station that uses your race's sensor station model, and works as a gate as soon as it is built: there is nothing to deploy. Construction ships build it, with the same construction work as a sensor station.
 - It is meant for a few important systems, not every planet: it costs 750,000 to build and 50,000 maintenance (the Hiver gate ship costs 30,000 and 300). Like other stations, it costs more to maintain at a system you don't own.
-- It has a sensor station's guns and sensors, and counts as your sensor station: a system can have one or the other, not both.
+- It is an upgraded sensor station: the same guns, and about a third more sensor range, both on the star map (20, was 15) and in combat. It counts as your sensor station, so a system can have one or the other, not both.
 - **You need the 4 GB version of the game for these gates.** Make it with `Make 4GB Version.cmd` (see [Letting the game use more memory](#letting-the-game-use-more-memory)) before you build one. With it, each gate adds 100 to what your gates can carry at one time. Without it, the station does not turn into a gate when it is built. Keep using the 4 GB version for that saved game.
 - A destroyer uses 1, a cruiser 6 and a dreadnought 12, so two gates (200) can carry 16 dreadnoughts. All your fleets travelling by gate share this total.
 - These races can no longer build the earlier gate ship, the Gatekeeper. Any you already have keep working.
