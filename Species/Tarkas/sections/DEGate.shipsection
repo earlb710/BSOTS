@@ -5,6 +5,7 @@ shipsection
 	socket_fore				CommandNode
 
 	requires				DRV_TpGate		// uses the Hiver gate model
+	requires				DRV_GatAmp		// only the Hiver get this, so it can't be built: replaced by DNStationGate, kept for old saves
 
 	section_type			mission
 	section_class			destroyer

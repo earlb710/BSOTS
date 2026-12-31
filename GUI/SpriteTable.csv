@@ -1758,6 +1758,7 @@ TECHSHIP_DNStationHabitat,TechTree\ShipArt\%s_DN_Station.tga,0,0,256,128
 TECHSHIP_DNStationRepair,TechTree\ShipArt\%s_DN_Station.tga,0,0,256,128
 TECHSHIP_DNStationScience,TechTree\ShipArt\%s_DN_Station.tga,0,0,256,128
 TECHSHIP_DNStationSensor,TechTree\ShipArt\%s_DN_Station.tga,0,0,256,128
+TECHSHIP_DNStationGate,TechTree\ShipArt\%s_DN_Station.tga,0,0,256,128
 TECHSHIP_DNStationTrade,TechTree\ShipArt\%s_DN_Station.tga,0,0,256,128
 TECHSHIP_DNWar,TechTree\ShipArt\%s_DN_Mission.tga,0,0,256,128
 

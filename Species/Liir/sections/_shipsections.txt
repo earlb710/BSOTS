@@ -168,3 +168,6 @@
 167	CRDeflectorScan.shipsection
 168	DNDeflectorEW.shipsection
 169	DEGate.shipsection
+170	DNStationGate.shipsection
+171	DNStationGate_Aft.shipsection
+172	DNStationGate_Fore.shipsection

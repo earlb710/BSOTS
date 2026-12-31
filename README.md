@@ -65,7 +65,7 @@ Much appreciation to all of the authors of various mods, contributors to BSOTS, 
 ### 5.0
 Start a new game for this version. The tech tree has changed, so older saves may not work properly.
 
-New: `Make 4GB Version.cmd` lets the game use up to 4 GB of memory, and gives every race except the Hiver bigger gates. See [Letting the game use more memory](#letting-the-game-use-more-memory).
+New: `Make 4GB Version.cmd` lets the game use up to 4 GB of memory, and makes the new gate stations work. See [Letting the game use more memory](#letting-the-game-use-more-memory).
 
 #### Trade and freighters
 - Trade is back for Humans, Hivers, Liir and Tarkas as well as the Morrigi. FTL Economics unlocks freighters, trade routes and trade stations. The Zuul still cannot trade.
@@ -184,12 +184,15 @@ The build price is the two existing sections added together:
 
 #### Gates for all races
 - New tech for every race except the Hiver: Gate Adaptation. It costs 150,000 research, needs Antimatter, and has its own icon.
-- It gives you Teleport Gate at once, and allows a destroyer gate ship, the Gatekeeper. It is meant for a few important systems, not every planet: it costs 750,000 to build and 50,000 maintenance (the Hiver one costs 30,000 and 300), and takes 25 times as much construction work. It uses the Hiver model.
-- **You need the 4 GB version of the game for these gates.** Make it with `Make 4GB Version.cmd` (see [Letting the game use more memory](#letting-the-game-use-more-memory)) before you research Gate Adaptation. With it, each gate adds 100 to what your gates can carry at one time. Without it, each gate adds only 4, for the same price.
+- It gives you Teleport Gate at once, and allows the Gate Station. It is a space station that uses your race's sensor station model, and works as a gate as soon as it is built: there is nothing to deploy. Construction ships build it, with the same construction work as a sensor station.
+- It is meant for a few important systems, not every planet: it costs 750,000 to build and 50,000 maintenance (the Hiver gate ship costs 30,000 and 300). Like other stations, it costs more to maintain at a system you don't own.
+- It has a sensor station's guns and sensors, and counts as your sensor station: a system can have one or the other, not both.
+- **You need the 4 GB version of the game for these gates.** Make it with `Make 4GB Version.cmd` (see [Letting the game use more memory](#letting-the-game-use-more-memory)) before you build one. With it, each gate adds 100 to what your gates can carry at one time. Without it, the station does not turn into a gate when it is built. Keep using the 4 GB version for that saved game.
 - A destroyer uses 1, a cruiser 6 and a dreadnought 12, so two gates (200) can carry 16 dreadnoughts. All your fleets travelling by gate share this total.
+- These races can no longer build the earlier gate ship, the Gatekeeper. Any you already have keep working.
 - The Hiver still start with gates, and theirs are unchanged: each adds 4, or 8 with Gate Amplifiers. Only the Hiver can get Gate Amplifiers, the cruiser gate and Farcasting.
 - If a fleet is too big for your gates, it may not be able to travel straight between two systems that both have your gates. Split the fleet, or stop at a system without a gate on the way.
-- In multiplayer, every player should use the 4 GB version made by the same version of the script. Games run with `sots_server.exe` are not covered: that program still uses 4.
+- In multiplayer, every player should use the 4 GB version made by the same version of the script. Games run with `sots_server.exe` are not covered: gate stations do not become gates there.
 
 #### Liir cloaking ships
 - The destroyer Cloaking section now has one medium and one small gun (was one medium).
@@ -370,11 +373,11 @@ The game can only use 2 GB of memory, and this mod's high-resolution planet text
 2. Double-click it. It makes a new program called `Sword of the Stars 4GB.exe`.
 3. Start that program to play. Steam's Play button still starts the original.
 
-The copy also gives every race except the Hiver bigger gates. See [Gates for all races](#gates-for-all-races).
+The copy also gives every race except the Hiver bigger gates, and makes their gate stations work. See [Gates for all races](#gates-for-all-races).
 
 If you already made a copy with an older version of the script, close the game and run the new one. It replaces the old copy.
 
-The script copies your own game program and changes only the memory setting and the gate size in the copy. Your original is not changed. To undo it, delete the copy.
+The script copies your own game program and changes only the memory setting and the gate rules in the copy. Your original is not changed. To undo it, delete the copy.
 
 ## External Links
 You can still mod the special effects using Kerberos' Apollo editor:

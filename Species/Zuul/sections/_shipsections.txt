@@ -156,3 +156,6 @@
 155	CRDeflectorScan.shipsection
 156	DNDeflectorEW.shipsection
 157	DEGate.shipsection
+158	DNStationGate.shipsection
+159	DNStationGate_Aft.shipsection
+160	DNStationGate_Fore.shipsection
