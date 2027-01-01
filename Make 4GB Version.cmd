@@ -3,13 +3,15 @@ rem  Makes "Sword of the Stars 4GB.exe", a copy of your own game program that
 rem  Windows allows to use up to 4 GB of memory instead of 2 GB. The copy also
 rem  gives every race except the Hiver bigger gates (100 per gate instead of 4),
 rem  and makes this mod's gate stations work as gates as soon as they are built.
+rem  It also makes auto resolve count how long weapons take to reload, and every
+rem  barrel of dual and triple guns.
 rem
 rem  How to use: put this file in your Sword of the Stars folder, next to
 rem  "Sword of the Stars.exe", and double-click it.
 rem
 rem  The original program is only read, never changed. The copy differs from it
-rem  by one setting (the "large address aware" flag) and four small changes for
-rem  gates, listed below. To undo, delete the copy.
+rem  by one setting (the "large address aware" flag), four small changes for gates
+rem  and three for auto resolve, listed below. To undo, delete the copy.
 rem
 rem  If you made the copy with an older version of this file, run this one again.
 rem  It replaces that copy with a new one.
@@ -84,6 +86,41 @@ $gateStation = @(
         0x90) }
 )
 
+# The auto resolve change. The game's own sum ignores how long a weapon takes to
+# reload, so a missile with a 33 second reload counts like a gun that fires every
+# few seconds. It also counts a dual or triple gun as one gun. The new code
+# multiplies each weapon's damage against ships by 8 / recharge_time (8 seconds is
+# the middle value of this mod's guns), and by the number of barrels. That number
+# is the digit in the weapon's model1 name, as in barrel_s2_uvlaser.x. Point
+# defense, mines, drones, planets and battles you play yourself are not changed.
+$autoResolve = @(
+    # When auto resolve has worked out a weapon's damage, go to the new code below.
+    @{ At = 0x2F270F
+       Old = [byte[]](0xD9,0xC9,0xD9,0x5B,0x2C)
+       New = [byte[]](0xE9,0xB4,0x96,0x2E,0x00) },
+    # New code in unused space: skip point defense and special weapons, count the
+    # reload time, go to the barrel code below, then store the damage and go back.
+    @{ At = 0x5DBDC8
+       Old = [byte[]](0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,
+        0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,
+        0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,
+        0x00,0x00,0x00,0x00,0x00,0x00,0x00)
+       New = [byte[]](0xD9,0xC9,0xF6,0x43,0x04,0x04,0x75,0x27,0xF6,0x43,0x04,0x13,0x74,0x21,0x8B,0x4B,
+        0x24,0xE3,0x1C,0x8B,0x4B,0x20,0x83,0xB9,0x0C,0x02,0x00,0x00,0x00,0x7E,0x10,0x6A,
+        0x08,0xDA,0x0C,0x24,0xD8,0xB1,0x0C,0x02,0x00,0x00,0xE9,0x4A,0x65,0xE3,0xFF,0xD9,
+        0x5B,0x2C,0xE9,0x15,0x69,0xD1,0xFF) },
+    # New code in unused space: count the barrels.
+    @{ At = 0x412341
+       Old = [byte[]](0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,
+        0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,
+        0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC,0xCC)
+       New = [byte[]](0x8D,0x91,0xF4,0x00,0x00,0x00,0x83,0x7A,0x14,0x10,0x72,0x02,0x8B,0x12,0x80,0x7A,
+        0x09,0x5F,0x75,0x15,0x0F,0xB6,0x52,0x08,0x83,0xEA,0x30,0x89,0x14,0x24,0x83,0xEA,
+        0x02,0x83,0xFA,0x01,0x77,0x03,0xDA,0x0C,0x24,0x59,0xE9,0x87,0x9A,0x1C,0x00) }
+)
+# A copy made by the version of this file that counted reload time but not barrels.
+$reloadOnlyHash = '20A5E8212DACEFFA3D30FE467C876C4FA5521A6B2EB019B58472682CC7D988E0'
+
 function Test-Bytes([byte[]]$bytes, $change, [string]$which) {
     $part = $change[$which]
     if ($change.At + $part.Length -gt $bytes.Length) { return $false }
@@ -135,6 +172,14 @@ try {
         $olderCopies += Get-Sha256 $bytes
         foreach ($change in $gateStation) { [Array]::Copy($change.New, 0, $bytes, $change.At, $change.New.Length) }
     }
+
+    # The auto resolve change also needs all of its parts.
+    $auto = $true
+    foreach ($change in $autoResolve) { if (-not (Test-Bytes $bytes $change 'Old')) { $auto = $false } }
+    if ($auto) {
+        $olderCopies += (Get-Sha256 $bytes), $reloadOnlyHash
+        foreach ($change in $autoResolve) { [Array]::Copy($change.New, 0, $bytes, $change.At, $change.New.Length) }
+    }
     $wanted = Get-Sha256 $bytes
 
     $replacing = $false
@@ -143,6 +188,7 @@ try {
         if ($existing -eq $wanted) {
             Write-Host 'You already have a correct "Sword of the Stars 4GB.exe". There is nothing to do.' -ForegroundColor Green
             if (-not $gates) { Write-Host 'It does not have the gate changes, because your game is a different version.' -ForegroundColor Yellow }
+            if (-not $auto) { Write-Host 'It does not have the auto resolve change, because your game is a different version.' -ForegroundColor Yellow }
             exit 0
         }
         # Only a copy that an older version of this file made is replaced.
@@ -168,6 +214,8 @@ try {
     Write-Host 'Start that program instead of the original to play with up to 4 GB of memory.'
     if ($gates) { Write-Host 'It also has the bigger gates (100 per gate) and working gate stations for every race except the Hiver.' }
     else { Write-Host 'It does not have the gate changes, because your game is a different version.' -ForegroundColor Yellow }
+    if ($auto) { Write-Host 'Auto resolve in it counts reload time and every barrel of dual and triple guns.' }
+    else { Write-Host 'It does not have the auto resolve change, because your game is a different version.' -ForegroundColor Yellow }
     if (-not $tested) {
         Write-Host ''
         Write-Host 'Note: your game is a different version from the one this was tested with.' -ForegroundColor Yellow

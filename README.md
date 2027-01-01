@@ -65,7 +65,7 @@ Much appreciation to all of the authors of various mods, contributors to BSOTS, 
 ### 5.0
 Start a new game for this version. The tech tree has changed, so older saves may not work properly.
 
-New: `Make 4GB Version.cmd` lets the game use up to 4 GB of memory, and makes the new gate stations work. See [Letting the game use more memory](#letting-the-game-use-more-memory).
+New: `Make 4GB Version.cmd` lets the game use up to 4 GB of memory, makes the new gate stations work, and makes auto resolve fairer. See [Letting the game use more memory](#letting-the-game-use-more-memory).
 
 #### Trade and freighters
 - Trade is back for Humans, Hivers, Liir and Tarkas as well as the Morrigi. FTL Economics unlocks freighters, trade routes and trade stations. The Zuul still cannot trade.
@@ -375,9 +375,11 @@ The game can only use 2 GB of memory, and this mod's high-resolution planet text
 
 The copy also gives every race except the Hiver bigger gates, and makes their gate stations work. See [Gates for all races](#gates-for-all-races).
 
+It also changes auto resolve, which ignored how long weapons take to reload and counted a dual or triple gun as a single one. That let missile fleets win battles they would lose when played. Now slow weapons such as missiles count for less, fast guns count for more, and every barrel counts. Battles you play yourself, point defense and attacks on planets are not changed. In multiplayer, every player should use the 4 GB version made by the same version of the script. `sots_server.exe` is not changed.
+
 If you already made a copy with an older version of the script, close the game and run the new one. It replaces the old copy.
 
-The script copies your own game program and changes only the memory setting and the gate rules in the copy. Your original is not changed. To undo it, delete the copy.
+The script copies your own game program and changes only the memory setting, the gate rules and auto resolve in the copy. Your original is not changed. To undo it, delete the copy.
 
 ## External Links
 You can still mod the special effects using Kerberos' Apollo editor:

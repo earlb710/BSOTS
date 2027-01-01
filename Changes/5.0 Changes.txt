@@ -68,6 +68,9 @@
 		The AI can now research the Advanced Emitter and more of the dual beam weapons.
 		Morrigi bio-war ships are on the AI list for attacking planets.
 
+	Auto resolve:
+		Auto resolve ignored how long weapons take to reload, so missile fleets could win battles they would lose when played. It now counts reload time. It also counted dual and triple guns as single guns, and now counts every barrel. Battles you play yourself, point defense and attacks on planets are not changed. This needs the 4 GB version made by Make 4GB Version.cmd.
+
 	More memory:
 		New script, "Make 4GB Version.cmd". Put it in your game folder and double-click it to make a copy of the game that can use up to 4 GB of memory instead of 2 GB. The original is not changed.
 
